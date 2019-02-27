@@ -79,6 +79,7 @@ Ctrl+o, enter and Ctrl+x
 
 **Start your masternode**
 
+In VPS console type:
 `cd ~ && ./BLOOD_BOUND_MASTERNODEd`
 
  
