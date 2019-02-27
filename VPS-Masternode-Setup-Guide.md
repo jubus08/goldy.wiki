@@ -47,9 +47,8 @@ Substitute it with your own values and without the “<>”s
 
     `sudo add-apt-repository ppa:bitcoin/bitcoin -y`
 
-    `sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/jubus08/goldy/releases/download/1.0.0.0/goldy.ubuntu16.04.zip && unzip goldy.ubuntu16.04.zip`
+    `sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/jubus08/goldy/releases/download/1.0.0.0/goldy.ubuntu16.04.zip && unzip goldy.ubuntu16.04.zip && ~/goldy/goldyd`
 
-    `./goldy/goldyd`
     
 
 **Configuration**
