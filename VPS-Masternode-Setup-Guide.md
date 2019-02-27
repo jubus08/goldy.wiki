@@ -80,7 +80,7 @@ Ctrl+o, enter and Ctrl+x
 **Start your masternode**
 
 In VPS console type:
-`cd ~ && ./BLOOD_BOUND_MASTERNODEd`
+`~/goldy/goldyd`
 
  
 Now, restart Control wallet, go to Masternode tab, select masternode and press "Start alias"
