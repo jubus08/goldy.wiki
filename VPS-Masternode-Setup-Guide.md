@@ -99,6 +99,7 @@ The following should appear:
 
 
 – Back in the VPS (remote wallet) and check masternode status
+
 `./goldy/goldy-cli masternode status`
 
 You should see something like:
