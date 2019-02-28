@@ -88,7 +88,7 @@ Ctrl+o, enter and Ctrl+x
 **Start your masternode**
 
 In VPS console type:
-`~/goldy/goldyd`
+`~/goldy/./goldyd`
 
  
 Now, restart Control wallet, go to Masternode tab, select masternode and press "Start alias"
@@ -100,7 +100,7 @@ The following should appear:
 
 – Back in the VPS (remote wallet) and check masternode status
 
-`./goldy/goldy-cli masternode status`
+`~/goldy/./goldy-cli masternode status`
 
 You should see something like:
 
