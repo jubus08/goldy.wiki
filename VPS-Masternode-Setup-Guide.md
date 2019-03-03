@@ -58,9 +58,9 @@ Substitute it with your own values and without the “<>”s
 
   Make the config look like this:
 
-`rpcuser=long random username`
+`rpcuser=longrandomusername`
 
-`rpcpassword=longer random password`
+`rpcpassword=longerrandompassword`
 
 `rpcallowip=127.0.0.1`
 
